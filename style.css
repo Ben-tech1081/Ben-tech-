@@ -236,7 +236,7 @@ a {
 .footer {
   background: #080e13;
   color: var(--white);
-  text-align: center;
+  text-align: left;
   padding: 35px 7%;
 }
 
